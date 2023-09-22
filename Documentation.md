@@ -1,47 +1,52 @@
-## Documentation
-[1](#1-the-basics) **|** [2](#2-using-psdb) **|** [3](#3-customising-psdb) **|** [4](#4-creating-deleting-and-changing-databases) **|** [placeholder](#0-debugging--error-codes)
-### The Basics
-In this chapter you can find the basic information about PSDB, even if you are an experienced Python developer reading this can help a lot.
-#### <u>Preformance:</u>
-Info: 10,000 databases running v0.1.4-alpha.6\
-Startup: 1s\
-Create: 30s
-#### <u>Modules:</u>
-Modules with a suffix of * are pre-installed
-- os*
-- time*
-- requests\
-To install a module run:
-`pip install requests` or use your corrisponding package manager
-#### <u>Database layout:</u>
+PSDB Wiki\
+Quick links: [Home](Home) **|** [Legal](Legal)
+# Introduction to PSDB
+Python Simple Database is a Python module that allows data to be stored safely without complication, it requires no knowledge except basic Python skills, PSDB does all the heavy lifting while keeping it human-readable.
+
+### <u>Modules:</u>
+Modules marked with * are pre-installed
+```
+os*
+time*
+requests
+```
+To install a module run `pip install requests` or use your corrisponding package manager.
+### <u>Database layout:</u>
+This is the basic format PSDB follows when creating a database.\
+⚠️ This is due to change ⚠️
 ```
 database description,type(s),creator,v,cv,
 {object_name
 varible_name varible_value
 }
 ```
-'database description' can be blank or '-' in PSDB it will be replaced with 'No description'\
-'type(s)' can be blank but **not** '-' (will be fixed - [status](#future-updates))\
-'creator' can be blank but **not** '-' (will be fixed - [status](#future-updates))\
-'v' can **not** be blank or '-' as it is required for checking compatability\
-'cv' can **not** be blank or '-' as it is required for checking compatibility\
-'object_name' can **not** be blank or '-' as it must be deleted\
-'variable_name' can **not** be blank or '-' as it must be deleted\
-'variable_value' can **not** be blank or '-' as it must be deleted
+| Name | About | Can be blank? | More |
+| ------------- | ------------- | ------------- | ------------- |
+| database description | (Optional) Description for databases | `True` |  |
+|'type(s)' | Not used | `True` |  |
+|'creator' | (Optional) Database creator | `True` |
+| v | Version number | `False` |  |
+| cv | Current version number | `False` | Not used |
+| object_name | Object name | `False` |  |
+| variable_name | Variable name | `False` |  |
+| variable_value | Variable Value | `False` |  |
 
-### 2. Using PSDB
-Initializing PSDB is most likely the simplest thing you will do when using PSDB, to properly initialise you need 3 lines of code it is best to do this before your main script starts as it may take a few seconds to initialise.
+# Using PSDB
+Initializing PSDB is most likely the simplest thing you will do when using PSDB, to properly initialise you need 3 lines of code, it is best to do this before your main script starts as it may take a few seconds to initialise.
 ```py
 import pythondatabase
 pythondatabase.settings(True, True)
 pythondatabase.start()
 ```
-`import pythondatabase` simply loads PSDB into your namespace\
-`.settings(True, True)` configures the settings, these can be changed throughout PSDB on the go. [More](#3-customising-psdb)\
-`.start()` starts PSDB correctly by scanning all databases, checking versions etc
+| Full Command | About | Arguments | Required? |
+| ------------- | ------------- | ------------- | ------------- |
+| `import pythonsimpledatabase` | Load pythonsimpledatabase into your global NS | | `True` |
+| `pythondatabase.settings(True, True)` | Configure PSDB to your needs | [More](#customising-psdb) | `False` |
+| `pythondatabase.start()` | Initalises PSDB fully | None | `True` |
 
-### 3. Customising PSDB
-When creating PSDB I decided to keep the settings minimal, meaning there are 3 settings you can control these are output, hide networking and debug. To change the first two settings use `pythonsimpledatabase.settings()` and pass in two arguments. Argument 0 is `HideNetworking` if `True` no networking alerts will appear looking nicer on small windows and keeping the terminal clear, if `False` (providing output is `True`) networking alerts will appear. Argument 1 is `output` this is a major setting as it controls all outputs to the terminal (depending on the type of output), if `True` an output will be printed to the terminal containing simple but important information, if `False` no output is printed excluding errors.
+
+### <u>Customising PSDB</u>
+When creating PSDB I decided to keep the settings minimal, meaning there are 3 settings you can control, these are output, hide networking and debug. To change the first two settings use `pythonsimpledatabase.settings()` and pass in two arguments. Argument 0 is `HideNetworking` if `True` no networking alerts will appear looking nicer on small windows and keeping the terminal clear, if `False` (providing output is `True`) networking alerts will appear. Argument 1 is `output` this is a major setting as it controls all outputs to the terminal (depending on the type of output), if `True` an output will be printed to the terminal containing simple but important information, if `False` no output is printed excluding errors.
 ```py
 import pythonsimpledatabase
 pythonsimpledatabase.settings(True, True)
@@ -59,7 +64,8 @@ pythonsimpledatabase.setdebug(True)
 | Position(0) | Setting | Description |
 | ------------- | ------------- | ------------- |
 | 0 | debug  | Disables and enables debugging |
-### 4. Creating, Deleting and Changing Databases:
+### <u>PSDB Databases:</u>
+Note: Added in 0.1.5-alpha
 | Function | Description | Arguments |
 | ------------- | ------------- | ------------- |
 |.create()|Creates a database file|`name`, `creator`|
@@ -82,7 +88,8 @@ pythonsimpledatabase.remove()
 ```
 ### 0. Debugging & Error Codes
 [Issues page](https://github.com/Englishexe/psdb/issues)
-#### <u>Error Table:</u>
+
+### <u>Error Table:</u>
 Whenever experiencing an error make an issue report to improve PSDB, and make sure to include the dump!
 | Error # | severity (L/H) | Reason | Fix |
 | ------------- | ------------- | ------------- | ------------- |
@@ -95,7 +102,7 @@ Whenever experiencing an error make an issue report to improve PSDB, and make su
 
 **Dump:**\
 When an error happens a long line of text is outputted below, this allows us to debug your error a lot faster as it contains vital information usually hidden from the user. This contains information from the version number to the CWD. When submitting an error please paste this text in (~ to ~) to speed up the debug process.
-#### Dump table
+### <u>Dump table</u>
 Table in order of output, other symbols are used to show the difference between sections
 | Display | Name | Description |
 | ------------- | ------------- | ------------- |

@@ -1,4 +1,4 @@
-**__Python Simple Database Wiki__**\
+**Python Simple Database Wiki**\
 Programmed by: Englishexe\
 Logo by: Commander\
 README & Wiki by: Englishexe\

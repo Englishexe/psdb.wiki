@@ -1,8 +1,7 @@
-# PSDB Wiki
-[Home](Home)\
-- [Release Notes](Release-Notes)\
-- [Documentation](Documentation)\
-    - [Sub](https://www.google.com)\
-
-[More](More)\
-[Legal](Legal)
+# [PSDB Wiki](https://github.com/Englishexe/psdb)
+Pages:
+- [Home](Home)
+- [Releases](Release-Notes)
+- [Documentation](Documentation)
+- [More](More)
+- [Legal](Legal)
