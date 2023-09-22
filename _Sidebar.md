@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Englishexe/psdb-program-resources/main/brand/psdbwikismaller.png" />
+</p>
 # [PSDB Wiki](https://github.com/Englishexe/psdb)
 Pages:
 - [Home](Home)
