@@ -1,6 +1,6 @@
 ## Documentation
 [1](#1-the-basics) **|** [2](#2-using-psdb) **|** [3](#3-customising-psdb) **|** [4](#4-creating-deleting-and-changing-databases) **|** [placeholder](#0-debugging--error-codes)
-### 1. The Basics
+### The Basics
 In this chapter you can find the basic information about PSDB, even if you are an experienced Python developer reading this can help a lot.
 #### <u>Preformance:</u>
 Info: 10,000 databases running v0.1.4-alpha.6\
