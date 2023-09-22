@@ -1,6 +1,10 @@
 # Python Simple Database Wiki
 
 ### Pages:
+- [Home](Home) - Current page
+- [Release Notes](ReleaseNotes)
+
+**BROKEN LINKS**
 - [Home](Home)
 - [Documentation](Documentation)
     - [1. The Basics](Documentation#the-basics)
