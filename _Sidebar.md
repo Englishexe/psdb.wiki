@@ -1,2 +1,1 @@
-Test
-l2
+For now, use the page menu above.
