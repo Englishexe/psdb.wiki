@@ -1,5 +1,3 @@
-# Python Simple Database Wiki
-![Design](https://raw.githubusercontent.com/Englishexe/psdb-program-resources/main/brand/psdbwiki.png)
 <p align="center">
   <img src="https://raw.githubusercontent.com/Englishexe/psdb-program-resources/main/brand/psdbwikismall.png" />
 </p>
