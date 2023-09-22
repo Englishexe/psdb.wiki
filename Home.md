@@ -2,7 +2,7 @@
 
 ### Pages:
 - [Home](Home) - Current page
-- [Release Notes](ReleaseNotes)
+- [Release Notes](Release-Notes)
 
 **BROKEN LINKS**
 - [Home](Home)
