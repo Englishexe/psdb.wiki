@@ -16,7 +16,16 @@ This page will hold future release notes, test links and more. Please note the w
 - [_Sidebar.md](_Sidebar)
 - [testpage.md](testpage)
 - [404.md](404)
-
+### RAW pages:
+- [Home](Home.md) - Current page
+- [Release Notes](Release-Notes.md)
+- [Documentation](Documentation.md)
+- [More](More.md)
+- [Legal](Legal.md)
+- [_Footer.md](_Footer.md)
+- [_Sidebar.md](_Sidebar.md)
+- [testpage.md](testpage.md)
+- [404.md](404.md)
 
 
 # PSDB Branding
