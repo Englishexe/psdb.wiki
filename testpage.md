@@ -12,10 +12,10 @@ This page will hold future release notes, test links and more. Please note the w
 - [More](More)
 - [Legal](Legal)
 ### Extra pages:
-- [_Footer.md](_Footer.md)
-- [_Sidebar.md](_Sidebar.md)
-- [testpage.md](testpage.md)
-- [404.md](404.md)
+- [_Footer.md](_Footer)
+- [_Sidebar.md](_Sidebar)
+- [testpage.md](testpage)
+- [404.md](404)
 
 
 
