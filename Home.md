@@ -20,4 +20,4 @@ Python Simple Database is a Python module that allows data to be stored safely w
 ### Contact me:
 Email: <englishexe8910@gmail.com>
 
-[Extra](testpage.md)
+[Extra](testpage)
