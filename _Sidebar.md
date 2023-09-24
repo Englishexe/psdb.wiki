@@ -2,9 +2,7 @@
   <img src="https://raw.githubusercontent.com/Englishexe/psdb-program-resources/main/brand/psdbwikisidebar.png" />
 </p>
 
-# 
-
-Pages:
+Main Pages:
 - [Home](Home)
 - [Releases](Release-Notes)
 - [Documentation](Documentation)

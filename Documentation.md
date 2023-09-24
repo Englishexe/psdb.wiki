@@ -1,5 +1,12 @@
-PSDB Wiki\
-Quick links: [Home](Home) **|** [Legal](Legal)
+On this page:
+- [Introduction](#introduction-to-psdb)
+    - [Modules](#modules)
+    - [Database Layout](#database-layout)
+- [Using PSDB](#using-psdb)
+    - [Customising PSDB](#customising-psdb)
+    - [PSDB Databases](#psdb-databases)
+    - [Debugging & Error Codes](#0-debugging--error-codes)
+
 # Introduction to PSDB
 Python Simple Database is a Python module that allows data to be stored safely without complication, it requires no knowledge except basic Python skills, PSDB does all the heavy lifting while keeping it human-readable.
 
@@ -127,3 +134,4 @@ Table in order of output, other symbols are used to show the difference between 
 |200|.status_code|The response code of [google](https://www.google.com)|
 
 
+[Home](home)
