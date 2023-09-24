@@ -2,30 +2,33 @@ testpage.md
 
 Wrong link? [Home](Home)
 
+> Tip:\
+> To quickly access this page, press the "." at the bottom of the sidebar.
+
 This page will hold future release notes, test links and more. Please note the wiki is updated diffrently to PSDB.
 
 # All pages
 ### main pages:
-- [Home](Home) - Current page
-- [Release Notes](Release-Notes)
-- [Documentation](Documentation)
-- [More](More)
-- [Legal](Legal)
+- [_Home](_Home)
+- [_Release Notes](_Release-Notes)
+- [_Documentation](_Documentation)
+- [_More](_More)
+- [_Legal](_Legal)
 ### Extra pages:
 - [_Footer.md](_Footer)
 - [_Sidebar.md](_Sidebar)
-- [testpage.md](testpage)
-- [404.md](404)
+- [_testpage.md](_testpage)
+- [_404.md](_404)
 ### RAW pages:
-- [Home](Home.md) - Current page
-- [Release Notes](Release-Notes.md)
-- [Documentation](Documentation.md)
-- [More](More.md)
-- [Legal](Legal.md)
+- [_Home](_Home.md)
+- [_Release Notes](_Release-Notes.md)
+- [_Documentation](_Documentation.md)
+- [_More](_More.md)
+- [_Legal](_Legal.md)
 - [_Footer.md](_Footer.md)
 - [_Sidebar.md](_Sidebar.md)
-- [testpage.md](testpage.md)
-- [404.md](404.md)
+- [_testpage.md](_testpage.md)
+- [_404.md](_404.md)
 
 
 # PSDB Branding

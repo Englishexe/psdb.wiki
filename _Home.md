@@ -9,15 +9,15 @@
 ```
 
 ### Main Pages:
-- [Home](Home) - Current page
-- [Release Notes](Release-Notes)
-- [Documentation](Documentation)
-- [More](More)
-- [Legal](Legal)
+- [Home](_Home) - Current page
+- [Release Notes](_Release-Notes)
+- [Documentation](_Documentation)
+- [More](_More)
+- [Legal](_Legal)
 
 ### About PSDB:
 Python Simple Database is a Python module that allows data to be stored safely without complication, it requires no knowledge except basic Python skills. PSDB does all the heavy lifting while keeping it human-readable. PSDB allows for customisation this allows developers to choose what PSDB outputs.
 ### Contact me:
 Email: <englishexe8910@gmail.com>
 
-[Extra](testpage)
+[Extra](_testpage)
