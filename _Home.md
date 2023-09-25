@@ -6,6 +6,7 @@
 ```diff
 - PSDB is in ALPHA, the API SHOULD NOT be considered stable (MAJOR < 0 (0.y.z))
 + The wiki is currently under construction
+- Home page not linked correctly (use nopages or home)
 ```
 
 ### Main Pages:
