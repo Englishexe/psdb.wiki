@@ -3,9 +3,9 @@
 </p>
 
 Main Pages:
-- [Home](_Home)
+- [Home](Home)
 - [Releases](_Release-Notes)
 - [Documentation](_Documentation)
 - [More](_More)
 - [Legal](_Legal)\
-[.](_testpage)
+<small><small>[TP](_testpage)</small></small>
