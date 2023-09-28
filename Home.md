@@ -6,7 +6,6 @@
 ```diff
 - PSDB is in ALPHA, the API SHOULD NOT be considered stable (MAJOR < 0 (0.y.z))
 + The wiki is currently under construction
-- Home page not linked correctly (use nopages or home)
 ```
 
 ### Main Pages:
@@ -20,5 +19,3 @@
 Python Simple Database is a Python module that allows data to be stored safely without complication, it requires no knowledge except basic Python skills. PSDB does all the heavy lifting while keeping it human-readable. PSDB allows for customisation this allows developers to choose what PSDB outputs.
 ### Contact me:
 Email: <englishexe8910@gmail.com>
-
-[Extra](_testpage)

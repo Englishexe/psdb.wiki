@@ -11,6 +11,6 @@ Beyond coding, I possess a unique proficiency as a drone pilot, combining my tec
 
 My programming journey is characterised by a relentless pursuit of excellence, a commitment to continuous learning, and an insatiable curiosity about the limitless possibilities that technology offers. I look forward to leveraging my skills and experiences to contribute to innovative projects, collaborate with like-minded professionals, and make a meaningful impact in the ever-evolving world of technology and programming.
 
-Thank you for taking the time to learn about me. If you have any questions [contact me](_Home#contact-me).
+Thank you for taking the time to learn about me. If you have any questions [contact me](Home#contact-me).
 
 [Home](home)
