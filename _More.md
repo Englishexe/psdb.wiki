@@ -13,4 +13,4 @@ My programming journey is characterised by a relentless pursuit of excellence, a
 
 Thank you for taking the time to learn about me. If you have any questions [contact me](_Home#contact-me).
 
-[Home](_home)
+[Home](home)
