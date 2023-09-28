@@ -1,4 +1,5 @@
 <p align="center">
+<a href="https://www.github.com/Englishexe/psdb/wiki">
   <img src="https://raw.githubusercontent.com/Englishexe/psdb-program-resources/main/brand/psdbwikismall.png" />
 </p>
 

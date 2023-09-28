@@ -4,7 +4,7 @@
 
 Main Pages:
 - [Home](Home)
-- [Releases](_Release-Notes)
+- [Release Notes](_Release-Notes)
 - [Documentation](_Documentation)
 - [More](_More)
 - [Legal](_Legal)\
