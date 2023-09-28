@@ -9,7 +9,7 @@ This page will hold future release notes, test links and more. Please note the w
 
 # All pages
 ### main pages:
-- [_Home](_Home)
+- [_Home](Home)
 - [_Release Notes](_Release-Notes)
 - [_Documentation](_Documentation)
 - [_More](_More)
@@ -20,7 +20,7 @@ This page will hold future release notes, test links and more. Please note the w
 - [_testpage.md](_testpage)
 - [_404.md](_404)
 ### RAW pages:
-- [_Home](_Home.md)
+- [_Home](Home.md)
 - [_Release Notes](_Release-Notes.md)
 - [_Documentation](_Documentation.md)
 - [_More](_More.md)
@@ -75,7 +75,7 @@ Notes:
 > For more information visit the [Wiki](https://github.com/Englishexe/psdb/wiki)
 
 ### Issues:
-If a release is foudn to not be working replace the body title with:
+If a release is found to not be working replace the body title with:
 # <u>NOT WORKING</u> Pre-releaseRelease X.Y.Z-alphabeta
 and at the bottom add\
 `This release is marked as 'NOT WORKING' since <issue>. (dd/mm/yy)`
