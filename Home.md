@@ -10,7 +10,7 @@
 ```
 
 ### Main Pages:
-- [Home](_Home) - Current page
+- [Home](Home) - Current page
 - [Release Notes](_Release-Notes)
 - [Documentation](_Documentation)
 - [More](_More)
