@@ -3,7 +3,7 @@ testpage.md
 Wrong link? [Home](Home)
 
 > Tip:\
-> To quickly access this page, press the "." at the bottom of the sidebar.
+> To quickly access this page, press "TP" at the bottom of the sidebar.
 
 This page will hold future release notes, test links and more. Please note the wiki is updated diffrently to PSDB.
 
@@ -40,18 +40,10 @@ For the social preview, and README.md
 For the [404](404) page
 
 ![2](https://raw.githubusercontent.com/Englishexe/psdb-program-resources/main/brand/psdb404small.png)
-### psdbwiki
-Not used
-
-![3](https://raw.githubusercontent.com/Englishexe/psdb-program-resources/main/brand/psdbwiki.png)
 ### psdbwikismall
-Used on the [home](home) page
+Used on the [home](home) page & [credit](_Credit) page
 
 ![4](https://raw.githubusercontent.com/Englishexe/psdb-program-resources/main/brand/psdbwikismall.png)
-### psdbwikismaller
-Not used
-
-![5](https://raw.githubusercontent.com/Englishexe/psdb-program-resources/main/brand/psdbwikismaller.png)
 ### psdbwikisidebar
 Used in the wiki sidebar
 
@@ -59,23 +51,31 @@ Used in the wiki sidebar
 
 # layout for release
 ### Title:
+```
 `X.Y.Z-alphabeta`
+```
 ### Body:
+```
 # Pre-releaseRelease X.Y.Z-alphabeta
 
 Notes:
 
 **X.Y.Z-alphabeta Notes:**
-```diff
+#```diff
 +   Added
 --- Changed
 -   Removed
-```
+#```
 
 > For more information visit the [Wiki](https://github.com/Englishexe/psdb/wiki)
+```
 
 ### Issues:
 If a release is found to not be working replace the body title with:
+```
 # <u>NOT WORKING</u> Pre-releaseRelease X.Y.Z-alphabeta
-and at the bottom add\
+```
+and at the bottom add
+```
 `This release is marked as 'NOT WORKING' since <issue>. (dd/mm/yy)`
+```

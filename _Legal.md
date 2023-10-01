@@ -1,6 +1,5 @@
-Legal document due revision
 # PSDB Legal
-#### As of 25/9/23 this is the official legal disclaimer for PSDB and other PSDB resources.
+#### As of 25/9/23 this is the official legal disclaimer for the PSDB program and respective resources and external programs
 Data Loss Risk:\
 Python Simple Database (PSDB) is a database handler designed for simplicity and ease of use. Users should be aware that there is a risk of data loss when using PSDB. While every effort has been made to ensure data integrity, PSDB cannot guarantee the complete prevention of data loss or corruption. Users are advised to regularly back up their data to minimise this risk.
 

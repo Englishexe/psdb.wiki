@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Englishexe/psdb-program-resources/main/brand/psdbwikisidebar.png" />
+  <img src="https://raw.githubusercontent.com/Englishexe/psdb-program-resources/main/images/psdbwikisidebar.png" />
 </p>
 
 Main Pages:

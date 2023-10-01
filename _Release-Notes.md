@@ -4,6 +4,7 @@ On this page:
 - [Table](#table)
 
 # Release Notes:
+Once major version 1 releases these will be removed and organised
 #### <u>V0.1-alpha</u>
 ```diff
 + Initialisation
@@ -57,7 +58,17 @@ On this page:
 +   Error Codes (Scroll up)
 -   Deprecated createdb() - create()
 ```
+#### <u>V0.1.5-alpha</u>
+```diff
+-   Removed createdb
+--- Renamed functions to python standard (word1_word2)
+
+```
 # Table
-| Version |Main Features | More |
-| ------------- | ------------- | ------------- |
-| 
+| Version | Notes | Main Features | More |
+| ------------- | ------------- | ------------- | ------------- |
+| 0.1-a | `Not Stable` | PSDB start up | -
+| 0.1.2-a | `Not Working` | SEMVER | -
+| 0.1.3-a | `Not Working` | Clean up | -
+| 0.1.4-a | `Not Working` | Multiple features | -
+| 0.1.5-a | `Working` | Major database work | Last release
